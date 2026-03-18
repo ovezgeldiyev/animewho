@@ -1,0 +1,320 @@
+.review {
+  padding: 40px 0 120px;
+  &__inner {
+    max-width: 850px;
+    &-top {
+      margin-bottom: 48px;
+      & > p {
+        color: $gray;
+      }
+    }
+    &-title {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 8px;
+    }
+  }
+  &User {
+    background: #191b28;
+    border-radius: 8px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding: 24px;
+    margin-bottom: 32px;
+    &__row {
+      width: calc(100% - 120px);
+      max-width: 644px;
+      display: flex;
+      align-items: flex-start;
+    }
+    &__avatar {
+      width: 40px;
+      height: 40px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border-radius: 50%;
+      overflow: hidden;
+      margin-right: 16px;
+      img {
+        @include fullImage;
+      }
+    }
+    &__input {
+      width: calc(100% - 56px);
+      display: flex;
+      justify-content: flex-start;
+      align-items: flex-start;
+      textarea {
+        width: 100%;
+        background: #191b28;
+        border: 1px solid #363cd5;
+        border-radius: 8px;
+        font-family: $mainFont;
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 24px;
+        color: $gray;
+        resize: unset;
+        padding: 12px 24px;
+        caret-color: $light-blue;
+        &::placeholder {
+          color: $gray;
+        }
+      }
+    }
+  }
+  &Sender {
+    background: #191b28;
+    border-radius: 8px;
+    padding: 24px 24px 24px 16px;
+    margin-bottom: 16px;
+    &__head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+    }
+    &__body {
+      padding-left: 48px;
+      color: $gray;
+      a {
+        color: $light-blue;
+        font-weight: 500;
+        font-family: $rubik;
+      }
+    }
+    &__avatar {
+      width: 32px;
+      height: 32px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border-radius: 50%;
+      overflow: hidden;
+      margin-right: 16px;
+      img {
+        @include fullImage;
+      }
+    }
+    &__name {
+      display: flex;
+      align-items: center;
+      h5 {
+        font-weight: 500;
+        color: $white2;
+        margin-right: 16px;
+      }
+      p {
+        color: $gray;
+        font-weight: 400;
+      }
+    }
+    &__info {
+      display: flex;
+      align-items: center;
+      &-reply {
+        background-color: transparent;
+        cursor: pointer;
+        transition: 0.3s ease;
+        font-family: $mainFont;
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 24px;
+        color: $light-blue;
+        margin-right: 20px;
+        display: flex;
+        align-items: center;
+        &:hover {
+          opacity: 0.8;
+        }
+        span {
+          width: 14px;
+          height: 14px;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          margin-right: 8px;
+          img {
+            width: 100%;
+          }
+        }
+      }
+      &-complain {
+        width: 20px;
+        height: 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: transparent;
+        cursor: pointer;
+        transition: 0.3s ease;
+        &:hover {
+          opacity: 0.8;
+        }
+        img {
+          width: 100%;
+        }
+      }
+    }
+  }
+  &Nested {
+    width: calc(100% - 16px);
+    max-width: 807px;
+    margin: 0 0 0 auto;
+    border-left: 2px solid $gray;
+    padding-left: 16px;
+    display: flex;
+    justify-content: flex-end;
+    &__inner {
+      width: 100%;
+      max-width: 762px;
+    }
+    .reviewSender {
+      margin-bottom: 8px;
+      &:last-child {
+        margin: 0;
+      }
+    }
+    .reviewUser {
+      margin-bottom: 16px;
+      &:last-child {
+        margin: 0;
+      }
+      &__row {
+        max-width: 554px;
+      }
+    }
+  }
+}
+// 930px
+@mixin review-md-lg {
+  .review {
+    padding: 30px 0 80px;
+    &__inner {
+      &-top {
+        margin-bottom: 32px;
+      }
+    }
+    &User {
+      margin-bottom: 20px;
+      &__input {
+        textarea {
+          padding: 12px 16px;
+        }
+      }
+    }
+  }
+}
+// 750px
+@mixin review-sm-md {
+  .review {
+    padding: 30px 0 50px;
+  }
+}
+// 650px
+@mixin review-sm-md-extra {
+  .review {
+  }
+}
+// 540px
+@mixin review-xsm-sm {
+  .review {
+    padding: 40px 0 20px;
+    &__inner {
+      &-top {
+        & > p {
+          font-size: 12px;
+        }
+      }
+      &-title {
+        h3 {
+          flex-direction: row;
+          font-size: 14px;
+          span {
+            margin: 0 8px -10px 0;
+          }
+        }
+      }
+      &-top {
+        margin-bottom: 18px;
+      }
+    }
+    &User {
+      flex-direction: column;
+      background: transparent;
+      padding: 0;
+      &__row {
+        width: 100%;
+        max-width: unset;
+        margin-bottom: 16px;
+        background-color: #191b28;
+        padding: 16px 8px 16px 16px;
+        border-radius: 8px;
+      }
+      &__avatar {
+        width: 44px;
+        height: 44px;
+      }
+      &__input {
+        width: calc(100% - 60px);
+        textarea {
+          padding: 8px 16px;
+          font-size: 14px;
+        }
+      }
+      .button {
+        width: 100%;
+      }
+    }
+    &Sender {
+      position: relative;
+      padding: 16px;
+      &__head {
+        padding-left: 60px;
+        margin-bottom: 8px;
+      }
+      &__avatar {
+        position: absolute;
+        top: 34px;
+        left: 16px;
+        width: 44px;
+        height: 44px;
+      }
+      &__name {
+        width: 100%;
+        justify-content: space-between;
+        h5 {
+          font-size: 14px;
+        }
+        p {
+          font-size: 12px;
+        }
+      }
+      &__info {
+        position: absolute;
+        bottom: 16px;
+        right: 16px;
+      }
+      &__body {
+        padding: 0 0 44px 60px;
+        p {
+          font-size: 12px;
+          @include ellipsis(3);
+        }
+      }
+    }
+    &Nested {
+      width: 100%;
+      padding: 0;
+      border: unset;
+    }
+  }
+}
+// 440px
+@mixin review-xxsm-xsm {
+  .review {
+  }
+}

@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/main.css" />
+    <title>Manga reader drop - single</title>
+  </head>
+
+  <body>
+    <section class="dash">
+      <div class="sidebar" id="sidebar">
+        <div class="sidebar__inner">
+          <div class="sidebar__head">
+            <h3>Settings</h3>
+            <div class="sidebar__head-close" id="sidebarClose">
+              <svg>
+                <use xlink:href="#closeIcon"></use>
+              </svg>
+            </div>
+          </div>
+          <div class="sidebar__inner-logo">
+            <img src="./images/logo.png" alt="" />
+          </div>
+          <div class="sidebar__inner-title">
+            <h5>Doraemon New Season</h5>
+            <span>
+              <img src="./images/icons/dashboard.svg" alt="" />
+            </span>
+          </div>
+          <div class="sidebar__inner-radio">
+            <button type="button">
+              <input type="radio" name="side1" checked />
+              <span> Chapter </span>
+            </button>
+            <button type="button">
+              <input type="radio" name="side1" />
+              <span> Volume </span>
+            </button>
+          </div>
+          <div class="sidebar__inner-main">
+            <div class="select uniq" name="group1" id="langSelect">
+              <div class="select__icon">
+                <img src="./images/icons/language.svg" alt="" />
+              </div>
+              <div class="select__arrow">
+                <svg>
+                  <use xlink:href="#chevron-bottom"></use>
+                </svg>
+              </div>
+              <div class="select__selected">
+                <h6>Language</h6>
+                <span>
+                  <img src="./images/icons/flags/gb.svg" alt="" />
+                </span>
+              </div>
+              <input type="hidden" value="" />
+              <ul class="select__options">
+                <div class="select__options-inner">
+                  <li data-value="1">
+                    <h6>English</h6>
+                    <span>
+                      <img src="./images/icons/flags/gb.svg" alt="" />
+                    </span>
+                  </li>
+                  <li data-value="2">
+                    <h6>Turkish</h6>
+                    <span>
+                      <img src="./images/icons/flags/turkey.svg" alt="" />
+                    </span>
+                  </li>
+                  <li data-value="3">
+                    <h6>Japan</h6>
+                    <span>
+                      <img src="./images/icons/flags/japan.svg" alt="" />
+                    </span>
+                  </li>
+                  <li data-value="4">
+                    <h6>English</h6>
+                    <span>
+                      <img src="./images/icons/flags/gb.svg" alt="" />
+                    </span>
+                  </li>
+                  <li data-value="5">
+                    <h6>Turkish</h6>
+                    <span>
+                      <img src="./images/icons/flags/turkey.svg" alt="" />
+                    </span>
+                  </li>
+                  <li data-value="6">
+                    <h6>Japan</h6>
+                    <span>
+                      <img src="./images/icons/flags/japan.svg" alt="" />
+                    </span>
+                  </li>
+                  <li data-value="7">
+                    <h6>English</h6>
+                    <span>
+                      <img src="./images/icons/flags/gb.svg" alt="" />
+                    </span>
+                  </li>
+                  <li data-value="8">
+                    <h6>Turkish</h6>
+                    <span>
+                      <img src="./images/icons/flags/turkey.svg" alt="" />
+                    </span>
+                  </li>
+                  <li data-value="9">
+                    <h6>Japan</h6>
+                    <span>
+                      <img src="./images/icons/flags/japan.svg" alt="" />
+                    </span>
+                  </li>
+                </div>
+              </ul>
+            </div>
+            <div class="select uniq" name="group2">
+              <div class="select__icon">
+                <img src="./images/icons/chapter.svg" alt="" />
+              </div>
+              <div class="select__arrow">
+                <svg>
+                  <use xlink:href="#chevron-bottom"></use>
+                </svg>
+              </div>
+              <div class="select__selected">
+                <h6>Chap 630</h6>
+              </div>
+              <input type="hidden" value="" />
+              <ul class="select__options">
+                <div class="select__options-inner">
+                  <li data-value="1">
+                    <h6>Chap 630</h6>
+                  </li>
+                  <li data-value="2">
+                    <h6>Chap 631</h6>
+                  </li>
+                  <li data-value="3">
+                    <h6>Chap 632</h6>
+                  </li>
+                  <li data-value="4">
+                    <h6>Chap 633</h6>
+                  </li>
+                  <li data-value="5">
+                    <h6>Chap 634</h6>
+                  </li>
+                  <li data-value="6">
+                    <h6>Chap 635</h6>
+                  </li>
+                  <li data-value="7">
+                    <h6>Chap 636</h6>
+                  </li>
+                  <li data-value="8">
+                    <h6>Chap 637</h6>
+                  </li>
+                  <li data-value="9">
+                    <h6>Chap 638</h6>
+                  </li>
+                </div>
+              </ul>
+            </div>
+            <div class="select uniq" name="group3">
+              <div class="select__icon">
+                <img src="./images/icons/page.svg" alt="" />
+              </div>
+              <div class="select__arrow">
+                <svg>
+                  <use xlink:href="#chevron-bottom"></use>
+                </svg>
+              </div>
+              <div class="select__selected">
+                <h6>Page 2</h6>
+              </div>
+              <input type="hidden" value="" />
+              <ul class="select__options">
+                <div class="select__options-inner">
+                  <li data-value="1">
+                    <h6>Page 1</h6>
+                  </li>
+                  <li data-value="2">
+                    <h6>Page 2</h6>
+                  </li>
+                  <li data-value="3">
+                    <h6>Page 3</h6>
+                  </li>
+                  <li data-value="4">
+                    <h6>Page 4</h6>
+                  </li>
+                  <li data-value="5">
+                    <h6>Page 5</h6>
+                  </li>
+                  <li data-value="6">
+                    <h6>Page 6</h6>
+                  </li>
+                  <li data-value="7">
+                    <h6>Page 7</h6>
+                  </li>
+                  <li data-value="8">
+                    <h6>Page 8</h6>
+                  </li>
+                  <li data-value="9">
+                    <h6>Page 9</h6>
+                  </li>
+                </div>
+              </ul>
+            </div>
+            <div class="sidebar__inner-arrows">
+              <button type="button" class="prev">
+                <svg>
+                  <use xlink:href="#arrow-right"></use>
+                </svg>
+                Prev
+              </button>
+              <button type="button" class="next">
+                Next
+                <svg>
+                  <use xlink:href="#arrow-right"></use>
+                </svg>
+              </button>
+            </div>
+          </div>
+          <div class="sidebar__links">
+            <a href="#">
+              <span>
+                <img src="./images/icons/report.svg" alt="" />
+              </span>
+              Report
+            </a>
+            <a href="#" class="active">
+              <span>
+                <img src="./images/icons/comment.svg" alt="" />
+              </span>
+              Comment
+            </a>
+            <a href="#">
+              <span>
+                <img src="./images/icons/save.svg" alt="" />
+              </span>
+              Add Bookmark
+            </a>
+            <a href="#">
+              <span>
+                <img src="./images/icons/detail.svg" alt="" />
+              </span>
+              Detail
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="dashTop">
+        <a href="index.html" class="dash__inner-back">
+          <span>
+            <img src="./images/icons/chevron-left-blue.svg" alt="" />
+          </span>
+          <h5>Back</h5>
+        </a>
+        <div class="dash__inner-head">
+          <div class="dash__inner-logo">
+            <img src="./images/logo.png" alt="" />
+          </div>
+          <div class="siderbarBtn" id="sidebarBtn">
+            <img src="./images/icons/settings.svg" alt="" />
+          </div>
+        </div>
+        <div class="dash__inner-title">
+          <h3>Doraemon New Season</h3>
+          <h6>
+            <span>
+              <img src="./images/icons/chapter.svg" alt="" />
+            </span>
+            Chap 630
+          </h6>
+        </div>
+      </div>
+      <div class="dash__inner">
+        <div class="dash__inner-swiper swiper3" id="swiperWrapper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <div class="dashItem">
+                <img src="./images/manga/doraemon/2.png" alt="" />
+                <img src="./images/manga/doraemon/2.png" alt="" />
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="dashItem">
+                <img src="./images/manga/doraemon/1.png" alt="" />
+                <img src="./images/manga/doraemon/2.png" alt="" />
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="dashItem">
+                <img src="./images/manga/doraemon/2.png" alt="" />
+                <img src="./images/manga/doraemon/1.png" alt="" />
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="dashItem">
+                <img src="./images/manga/doraemon/1.png" alt="" />
+                <img src="./images/manga/doraemon/1.png" alt="" />
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="dashItem">
+                <img src="./images/manga/doraemon/2.png" alt="" />
+                <img src="./images/manga/doraemon/1.png" alt="" />
+              </div>
+            </div>
+          </div>
+          <div class="dash__inner-foot">
+            <div class="swiper-button-prev">
+              <svg>
+                <use xlink:href="#arrow-right"></use>
+              </svg>
+              Prev
+            </div>
+            <div class="swiper-button-next">
+              Next
+              <svg>
+                <use xlink:href="#arrow-right"></use>
+              </svg>
+            </div>
+            <div class="swiper-pagination"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Sprites
+    =========================================== -->
+    <!-- <svg>
+      <use xlink:href="#voice"></use>
+    </svg> -->
+    <svg style="display: none">
+      <symbol id="saveIcon" viewBox="0 0 16 16" fill="none">
+        <g>
+          <path
+            d="M11.7287 2.21471C12.462 2.30004 13 2.93271 13 3.67137V14L8 11.5L3 14V3.67137C3 2.93271 3.53733 2.30004 4.27133 2.21471C6.74879 1.92713 9.25121 1.92713 11.7287 2.21471Z"
+            stroke="currentColor"
+            stroke-width="1.5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </g>
+      </symbol>
+      <symbol id="menuIcon" viewBox="0 0 16 16">
+        <g>
+          <path
+            d="M2.5 4.5H13.5M2.5 8H13.5M2.5 11.5H13.5"
+            stroke="currentColor"
+            stroke-width="1.5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </g>
+      </symbol>
+      <symbol id="starIcon" viewBox="0 0 16 16" fill="none">
+        <g>
+          <path
+            d="M7.65336 2.33265C7.68156 2.26387 7.72958 2.20503 7.79131 2.16362C7.85304 2.12221 7.92569 2.1001 8.00003 2.1001C8.07436 2.1001 8.14702 2.12221 8.20875 2.16362C8.27048 2.20503 8.3185 2.26387 8.3467 2.33265L9.76336 5.73998C9.78988 5.80374 9.83347 5.85894 9.88934 5.89952C9.94521 5.9401 10.0112 5.96448 10.08 5.96998L13.7587 6.26465C14.0914 6.29131 14.226 6.70665 13.9727 6.92331L11.17 9.32465C11.1177 9.36944 11.0786 9.42778 11.0572 9.49328C11.0358 9.55878 11.0329 9.62891 11.0487 9.69598L11.9054 13.286C11.9226 13.358 11.9181 13.4335 11.8924 13.503C11.8667 13.5724 11.821 13.6327 11.7611 13.6763C11.7012 13.7198 11.6297 13.7445 11.5557 13.7475C11.4817 13.7504 11.4085 13.7313 11.3454 13.6926L8.19536 11.7693C8.13654 11.7334 8.06895 11.7144 8.00003 11.7144C7.9311 11.7144 7.86351 11.7334 7.80469 11.7693L4.65469 13.6933C4.59153 13.732 4.51833 13.7511 4.44433 13.7481C4.37034 13.7452 4.29886 13.7204 4.23894 13.6769C4.17902 13.6334 4.13334 13.5731 4.10766 13.5036C4.08199 13.4342 4.07748 13.3587 4.09469 13.2866L4.95136 9.69598C4.96725 9.62891 4.96433 9.55876 4.94292 9.49325C4.92151 9.42773 4.88245 9.36939 4.83003 9.32465L2.02736 6.92331C1.97092 6.8752 1.93003 6.81143 1.90987 6.74006C1.8897 6.66869 1.89117 6.59295 1.91409 6.52241C1.937 6.45188 1.98033 6.38974 2.0386 6.34385C2.09686 6.29796 2.16742 6.2704 2.24136 6.26465L5.92003 5.96998C5.98886 5.96448 6.05484 5.9401 6.11071 5.89952C6.16658 5.85894 6.21018 5.80374 6.23669 5.73998L7.65336 2.33265Z"
+            stroke="currentColor"
+            stroke-width="1.5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </g>
+      </symbol>
+
+      <symbol id="closeIcon" viewBox="0 0 24 24">
+        <g>
+          <path
+            d="M6 18L18 6M6 6L18 18"
+            stroke="currentColor"
+            stroke-width="1.5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </g>
+      </symbol>
+      <symbol id="searchIcon" viewBox="0 0 24 24">
+        <g>
+          <path
+            fill-rule="evenodd"
+            clip-rule="evenodd"
+            d="M17.7452 15.441L24 21.646L21.6271 24L15.3391 17.762C13.7625 18.833 11.8584 19.46 9.80806 19.46C4.40002 19.46 0 15.096 0 9.73C0 4.365 4.40002 0 9.80806 0C15.2171 0 19.6171 4.365 19.6171 9.73C19.6171 11.862 18.9216 13.836 17.7452 15.441ZM9.80906 2.853C5.98664 2.853 2.8769 5.938 2.8769 9.73C2.8769 13.522 5.98564 16.607 9.80906 16.607C13.6315 16.607 16.7412 13.522 16.7412 9.73C16.7412 5.938 13.6315 2.853 9.80906 2.853Z"
+            fill="currentColor"
+          />
+        </g>
+      </symbol>
+      <symbol id="chevron-left" viewBox="0 0 8 14">
+        <g>
+          <path
+            d="M7 13L1 7L7 1"
+            stroke="currentColor"
+            stroke-width="1.5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            fill="none"
+          />
+        </g>
+      </symbol>
+      <symbol id="chevron-bottom" viewBox="0 0 14 8" fill="none">
+        <g>
+          <path
+            d="M13 1L7 7L1 0.999999"
+            stroke="currentColor"
+            stroke-width="1.5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </g>
+      </symbol>
+      <symbol id="arrow-right" viewBox="0 0 26 8" fill="none">
+        <g>
+          <path
+            d="M22.5 1.5L25 4M25 4L22.5 6.5M25 4H1"
+            stroke="currentColor"
+            stroke-width="1.5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </g>
+      </symbol>
+    </svg>
+
+    <!-- js
+    =========================================== -->
+    <script src="./js/swiper.js"></script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>
